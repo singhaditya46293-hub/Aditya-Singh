@@ -1,0 +1,5 @@
+{
+  "name": "Vroomy",
+  "description": "Ultra-fast on-demand roadside assistance. Help arrives in a zip with Vroomy's professional partner network.",
+  "requestFramePermissions": ["geolocation"]
+}
